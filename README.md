@@ -1,4 +1,4 @@
 # WanderLust
-made by-: Krishna Saraswat
+made by-: Devansh Mishra
 
 
